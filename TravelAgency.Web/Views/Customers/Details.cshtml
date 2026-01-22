@@ -1,0 +1,40 @@
+﻿@model TravelAgency.Domain.Models.Customer
+
+@{
+    ViewData["Title"] = "Customer Details";
+}
+
+<div class="container mt-4">
+    <h1>Customer Details</h1>
+    <hr />
+
+    <div class="card shadow-sm">
+        <div class="card-header bg-info text-white">
+            <h5 class="mb-0">Information for @Model.FirstName @Model.LastName</h5>
+        </div>
+        <div class="card-body">
+            <dl class="row">
+                <dt class="col-sm-3 font-weight-bold">First Name</dt>
+                <dd class="col-sm-9">@Model.FirstName</dd>
+
+                <dt class="col-sm-3 font-weight-bold">Last Name</dt>
+                <dd class="col-sm-9">@Model.LastName</dd>
+
+                <dt class="col-sm-3 font-weight-bold">Email Address</dt>
+                <dd class="col-sm-9">
+                    <a href="mailto:@Model.Email">@Model.Email</a>
+                </dd>
+
+                <dt class="col-sm-3 font-weight-bold">Phone Number</dt>
+                <dd class="col-sm-9">@Model.PhoneNumber</dd>
+
+                <dt class="col-sm-3 font-weight-bold">Customer ID</dt>
+                <dd class="col-sm-9 text-muted small">@Model.Id</dd>
+            </dl>
+        </div>
+        <div class="card-footer bg-light">
+            <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Edit Info</a>
+            <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+        </div>
+    </div>
+</div>

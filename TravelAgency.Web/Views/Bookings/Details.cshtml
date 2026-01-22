@@ -1,0 +1,57 @@
+﻿@model TravelAgency.Domain.Models.Booking
+
+@{
+    ViewData["Title"] = "Booking Details";
+}
+
+<div class="container mt-4">
+    <div class="card border-primary shadow">
+        <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+            <h4 class="mb-0">Reservation Details</h4>
+            <span class="badge bg-light text-dark">ID: @Model.Id.ToString().Substring(0, 8)...</span>
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-md-6 border-end">
+                    <h5 class="text-muted"><i class="bi bi-person"></i> Customer Info</h5>
+                    <hr />
+                    <dl class="row">
+                        <dt class="col-sm-4">Full Name:</dt>
+                        <dd class="col-sm-8">@Model.Customer?.FirstName @Model.Customer?.LastName</dd>
+
+                        <dt class="col-sm-4">Email:</dt>
+                        <dd class="col-sm-8">@Model.Customer?.Email</dd>
+                    </dl>
+                </div>
+
+                <div class="col-md-6">
+                    <h5 class="text-muted"><i class="bi bi-geo-alt"></i> Travel Package</h5>
+                    <hr />
+                    <dl class="row">
+                        <dt class="col-sm-4">Package:</dt>
+                        <dd class="col-sm-8"><strong>@Model.TravelPackage?.Name</strong></dd>
+
+                        <dt class="col-sm-4">Price:</dt>
+                        <dd class="col-sm-8 text-success fw-bold">@Model.TravelPackage?.Price.ToString("C")</dd>
+                    </dl>
+                </div>
+            </div>
+
+            <div class="row mt-4 bg-light p-3 rounded">
+                <div class="col-md-6">
+                    <strong>Booking Date:</strong> @Model.BookingDate.ToString("dd.MM.yyyy HH:mm")
+                </div>
+                <div class="col-md-6">
+                    <strong>Status:</strong>
+                    <span class="badge @(Model.Status.ToString() == "Confirmed" ? "bg-success" : "bg-warning")">
+                        @Model.Status
+                    </span>
+                </div>
+            </div>
+        </div>
+        <div class="card-footer">
+            <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Edit Reservation</a>
+            <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,20 @@
+﻿@model TravelAgency.Domain.Models.Itinerary
+
+@{
+    ViewData["Title"] = "Delete Activity";
+}
+
+<div class="container mt-4 text-center">
+    <div class="card border-danger shadow p-4">
+        <h2 class="text-danger">Are you sure?</h2>
+        <p class="lead">You are about to delete <strong>Day @Model.DayNumber</strong> from the itinerary.</p>
+        <hr />
+        <p class="text-muted italic">"@Model.ActivityDescription"</p>
+
+        <form asp-action="Delete">
+            <input type="hidden" asp-for="Id" />
+            <button type="submit" class="btn btn-danger btn-lg px-5">Yes, Delete</button>
+            <a asp-action="Index" class="btn btn-light btn-lg px-5 border">Cancel</a>
+        </form>
+    </div>
+</div>

@@ -1,0 +1,37 @@
+﻿@model TravelAgency.Domain.Models.Itinerary
+
+@{
+    ViewData["Title"] = "Edit Activity";
+}
+
+<div class="container mt-4">
+    <h1>Edit Itinerary Day</h1>
+    <hr />
+    <div class="row">
+        <div class="col-md-6">
+            <form asp-action="Edit">
+                <input type="hidden" asp-for="Id" />
+
+                <div class="form-group mb-3">
+                    <label class="fw-bold">Travel Package</label>
+                    <select asp-for="TravelPackageId" class="form-control" asp-items="ViewBag.TravelPackageId"></select>
+                </div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="DayNumber" class="fw-bold">Day Number</label>
+                    <input asp-for="DayNumber" class="form-control" type="number" />
+                </div>
+
+                <div class="form-group mb-3">
+                    <label asp-for="ActivityDescription" class="fw-bold">Activity Description</label>
+                    <textarea asp-for="ActivityDescription" class="form-control" rows="5"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
