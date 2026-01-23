@@ -2,18 +2,21 @@
 using TravelAgency.Domain.Models;
 using TravelAgency.Service.Implementations;
 using TravelAgency.Service.Interfaces;
+using TravelAgency.Domain.DTO;
 
 namespace TravelAgency.Web.Controllers
 {
     public class TravelPackagesController : Controller
     {
         private readonly ITravelPackageService _service;
-        private readonly IDestinationService _destinationService; 
-      
-        public TravelPackagesController(ITravelPackageService service, IDestinationService destinationService)
+        private readonly IDestinationService _destinationService;
+        private readonly IWeatherService _weatherService; 
+
+        public TravelPackagesController(ITravelPackageService packageService, IDestinationService destinationService, IWeatherService weatherService)
         {
-            _service = service;
+            _service = packageService;
             _destinationService = destinationService;
+            _weatherService = weatherService;
         }
 
         public async Task<IActionResult> Index()
@@ -57,23 +60,18 @@ namespace TravelAgency.Web.Controllers
             return RedirectToAction(nameof(Index));
         }
 
-        //public async Task<IActionResult> Details(Guid id)
-        //{
-        //    var package = await _service.GetByIdAsync(id);
-        //    if (package == null) return NotFound();
-
-        //    return View(package);
-        //}
-
         public async Task<IActionResult> Details(Guid id)
         {
             var package = await _service.GetByIdAsync(id);
             if (package == null) return NotFound();
-
-           
-            ViewBag.CountryInfo = await _destinationService.GetCountryInfoAsync(package.Destination);
+            var countryInfo = await _destinationService.GetCountryInfoAsync(package.Destination);
+            ViewBag.CountryInfo = countryInfo;
+       
+            string cityForWeather = countryInfo?.Capital ?? package.Destination;
+            ViewBag.WeatherInfo = await _weatherService.GetWeatherAsync(cityForWeather);
 
             return View(package);
         }
+
     }
 }

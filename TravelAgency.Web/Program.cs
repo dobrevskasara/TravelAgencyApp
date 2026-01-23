@@ -23,6 +23,7 @@ builder.Services.AddTransient<IBookingService, BookingService>();
 builder.Services.AddTransient<IItineraryService, ItineraryService>();
 
 builder.Services.AddHttpClient<IDestinationService, DestinationService>();
+builder.Services.AddHttpClient<IWeatherService, WeatherService>();
 
 builder.Services.AddIdentity<IdentityUser, IdentityRole>()
     .AddEntityFrameworkStores<ApplicationDbContext>()
@@ -33,6 +34,12 @@ builder.Services.AddHttpClient();
 
 
 var app = builder.Build();
+
+using (var scope = app.Services.CreateScope())
+{
+    var db = scope.ServiceProvider.GetRequiredService<ApplicationDbContext>();
+    db.Database.Migrate();
+}
 
 // Configure the HTTP request pipeline.
 if (!app.Environment.IsDevelopment())
