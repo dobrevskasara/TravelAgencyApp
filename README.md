@@ -1,22 +1,46 @@
-\# Travel Agency - Travel Packages, Customers, Bookings, Itineraries
+\# 🌍 Travel Agency
 
 
 
-This project is a web application for managing a travel agency, developed using the \*\*Onion architecture\*\*. With this application, you can:
+A modern web application for managing a travel agency, built using the \*\*Onion Architecture\*\*.
 
 
 
-\- Create and manage \*\*travel packages\*\*
-
-\- Handle \*\*bookings and reservations\*\*
-
-\- Manage \*\*clients and customer information\*\*
-
-\- Organize detailed \*\*travel itineraries\*\*
+\## ✨ Features
 
 
 
-The goal of this application is to \*\*simplify the process of planning and organizing trips\*\*. Additionally, the system is integrated with an \*\*external API\*\* to retrieve up-to-date information about travel destinations, ensuring a seamless experience for both agents and clients.
+\- Manage \*\*travel packages\*\*
+
+\- Handle \*\*customers and bookings\*\*
+
+\- Create and organize \*\*travel itineraries\*\*
+
+\- Integrate with an \*\*external API\*\* for destination data
+
+
+
+\## 🎯 Purpose
+
+
+
+The main goal of this project is to simplify and digitalize the process of planning and organizing trips for travel agencies.  
+
+By centralizing all operations in one system, agents can work faster and more efficiently, while clients get a better overall experience.
+
+
+
+\## 🛠️ Tech \& Architecture
+
+
+
+\- ASP.NET Core  
+
+\- Entity Framework Core  
+
+\- Onion Architecture  
+
+\- External REST API integration
 
 
 
