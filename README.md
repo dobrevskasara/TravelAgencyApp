@@ -26,9 +26,5 @@
 </ul>
 
 
-![Customer page](C:\Users\sarad\Downloads\travel-package.png)
-
-C:\Users\sarad\Downloads\travel-package.png
-
 
 
