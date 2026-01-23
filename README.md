@@ -26,4 +26,7 @@
 </ul>
 
 
+![Customer page](C:\Users\sarad\Downloads\travel-package.png)
+
+
 

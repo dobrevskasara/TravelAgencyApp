@@ -6,7 +6,6 @@ by editing this MSBuild file. In order to learn more about this please visit htt
 <Project>
   <PropertyGroup>
     <TimeStampOfAssociatedLegacyPublishXmlFile />
-    <History>True|2026-01-23T02:24:44.0029207Z||;True|2026-01-23T03:10:34.0313726+01:00||;True|2026-01-23T03:07:47.6266395+01:00||;</History>
-    <LastFailureDetails />
+    <EncryptedPassword />
   </PropertyGroup>
 </Project>
