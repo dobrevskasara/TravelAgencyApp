@@ -1,68 +1,29 @@
-\# ✈️ \*\*Travel Agency - Management System\*\*
+<h1 align="center">✈️ Travel Agency Management System</h1>
 
+<p align="center">
+  <b>A modern web application for managing a travel agency</b><br>
+  Built with Onion Architecture and ASP.NET Core
+</p>
 
+<hr>
 
-\## 📌 \*\*Project Overview\*\*
+<h2>🚀 Main Features</h2>
+<ul>
+  <li><b>Create and manage travel packages</b></li>
+  <li><b>Handle bookings and reservations</b></li>
+  <li><b>Manage clients and customer data</b></li>
+  <li><b>External API integration</b></li>
+</ul>
 
+<hr>
 
-
-This project is a \*\*web application for managing a travel agency\*\*, developed using the \*\*Onion Architecture\*\*.  
-
-It provides a complete system for handling all core operations in one place.
-
-
-
----
-
-
-
-\## 🚀 \*\*Main Features\*\*
-
-
-
-✔️ \*\*Create and manage travel packages\*\*  
-
-✔️ \*\*Handle bookings and reservations\*\*  
-
-✔️ \*\*Manage clients and customer data\*\*  
-
-✔️ \*\*Organize detailed travel itineraries\*\*  
-
-✔️ \*\*External API integration for destinations\*\*
-
-
-
----
-
-
-
-\## 🎯 \*\*Project Goal\*\*
-
-
-
-The main objective of this application is to \*\*simplify and automate the process of planning and organizing trips\*\*.  
-
-By using a centralized system, travel agents can work more efficiently, while customers receive a smoother and more reliable experience.
-
-
-
----
-
-
-
-\## 🧱 \*\*Architecture \& Technologies\*\*
-
-
-
-🔹 \*\*Onion Architecture\*\*  
-
-🔹 \*\*ASP.NET Core\*\*  
-
-🔹 \*\*Entity Framework Core\*\*  
-
-🔹 \*\*REST API Integration\*\*  
-
-🔹 \*\*MVC Pattern\*\*
+<h2>🧱 Technologies</h2>
+<ul>
+  <li>ASP.NET Core</li>
+  <li>Entity Framework Core</li>
+  <li>Onion Architecture</li>
+  <li>REST API</li>
+</ul>
 
 
 
